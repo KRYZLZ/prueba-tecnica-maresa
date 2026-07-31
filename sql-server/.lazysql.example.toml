@@ -1,0 +1,9 @@
+[[database]]
+Name = "Maresa SQL Server Admin"
+Provider = "sqlserver"
+URL = "sqlserver://sa:change-this-local-password@localhost:1433/maresa_db?encrypt=disable"
+
+[[database]]
+Name = "Maresa SQL Server User"
+Provider = "sqlserver"
+URL = "sqlserver://maresa_app:change-this-local-password@localhost:1433/maresa_db?encrypt=disable"

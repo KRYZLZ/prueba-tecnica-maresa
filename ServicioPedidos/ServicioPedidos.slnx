@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ServicioPedidos.Api/ServicioPedidos.Api.csproj" />
+    <Project Path="src/ServicioPedidos.Application/ServicioPedidos.Application.csproj" />
+    <Project Path="src/ServicioPedidos.Domain/ServicioPedidos.Domain.csproj" />
+    <Project Path="src/ServicioPedidos.Infrastructure/ServicioPedidos.Infrastructure.csproj" />
+  </Folder>
+</Solution>
