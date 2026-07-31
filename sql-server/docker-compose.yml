@@ -4,7 +4,7 @@ services:
     container_name: maresa-sqlserver
     environment:
       ACCEPT_EULA: "Y"
-      MSSQL_SA_PASSWORD: "Maresa123!"
+      MSSQL_SA_PASSWORD: "${MSSQL_SA_PASSWORD:?Set MSSQL_SA_PASSWORD in sql-server/.env}"
     ports:
       - "1433:1433"
     volumes:
